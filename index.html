@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Fair Price</title>
+<meta name="description" content="A daily game about strange products. Name the price. Then: real or fake?">
+<meta name="theme-color" content="#2343D9">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="img/icon-192.png">
+<link rel="apple-touch-icon" href="img/icon-192.png">
+<meta property="og:title" content="Fair Price">
+<meta property="og:description" content="5 strange products a day. Name the price. Then: real or fake?">
+<meta property="og:image" content="img/og.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Archivo:wght@400;600;700;800&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/app.css">
+</head>
+<body>
+<header class="top">
+  <div class="top-in">
+    <a class="logo" href="#/">Fair <span>Price</span></a>
+    <nav class="nav" id="nav" aria-label="Main">
+      <a href="#/" data-r="today">Today</a>
+      <a href="#/practice" data-r="practice">Practice</a>
+      <a href="#/stats" data-r="stats">Stats</a>
+      <a href="#/boards" data-r="boards">Nonsense Tank</a>
+    </nav>
+    <div class="tools">
+      <span class="chip" id="streak" title="Days in a row" hidden></span>
+      <button class="chip" id="mute" aria-pressed="true" title="Sound">🔇</button>
+      <span id="account"></span>
+    </div>
+  </div>
+</header>
+<main class="page" id="app" aria-live="polite"></main>
+<footer class="foot">Fair Price: 5 strange products a day. Real products link to the store that sells them; no affiliation with any store or brand. Product pictures are AI-generated, the same way for real and fake products. Avatars: Fluent Emoji by Microsoft (MIT).</footer>
+<script src="js/app.js"></script>
+<script src="js/board.js"></script>
+<script type="module" src="ai-studio.js"></script>
+</body>
+</html>
